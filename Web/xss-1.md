@@ -1,12 +1,12 @@
 `PoC`
 
-<img width="745" height="122" alt="캡2처" src="https://github.com/user-attachments/assets/c62902a9-0808-4432-b0bd-acf27d08a892" />
+<img width="400" height="122" alt="캡2처" src="https://github.com/user-attachments/assets/c62902a9-0808-4432-b0bd-acf27d08a892" />
 /vuln?param="문자열" 문자열이 필터링 없이 그대로 출력
 
-<img width="1251" height="262" alt="캡처" src="https://github.com/user-attachments/assets/07d26327-0392-45e7-a4d8-8b54c115b199" />
+<img width="500" height="262" alt="캡처" src="https://github.com/user-attachments/assets/07d26327-0392-45e7-a4d8-8b54c115b199" />
 /vuln?param= "" Reflected Xss 취약점 존재
 
-<img width="1189" height="273" alt="캡3처" src="https://github.com/user-attachments/assets/e2946b7c-7423-4fbe-8128-8f6959301052" />
+<img width="500" height="273" alt="캡3처" src="https://github.com/user-attachments/assets/e2946b7c-7423-4fbe-8128-8f6959301052" />
 /memo?memo="문자열" 문자열이 메모됨
 
 
